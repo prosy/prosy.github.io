@@ -29,6 +29,10 @@
     .media.duo{ gap:1.2em; }
     .media.duo figure{ margin:0; display:flex; flex-direction:column; align-items:center; }
     .media.duo .asset{ max-height:248px; }
+    .media.pair{ flex-direction:row; align-items:flex-end; justify-content:center; gap:1.1em; }
+    .media.pair figure{ margin:0; display:flex; flex-direction:column; align-items:center; min-width:0; }
+    .media.pair .asset{ max-height:330px; }
+    .media.pair .asset-caption{ min-height:2.4em; }  /* 2 lines, so image bottoms stay aligned */
     .jd{ list-style:none; margin:.6em 0 0; padding:0; }
     .jd li{ position:relative; padding-left:1.15em; margin:.6em 0; font-size:.66em; color:var(--ink); line-height:1.4; }
     .jd li::before{ content:"\2192"; position:absolute; left:0; color:var(--amber); }
@@ -63,13 +67,13 @@
             <h1 style="font-size:1.75em;margin-bottom:.1em;">Things I've&nbsp;built.</h1>
             <ul class="jd">
               <li>AI-native builder — <b>five start-ups, two exits.</b></li>
-              <li><b>143 production deploys in ~12 weeks</b> (~12/week, peaking at 23) — a two-sided Agent2Agent marketplace, shipped.</li>
+              <li><b>141 production deploys in ~10 weeks</b> (~14/week, peaking at 23) — a two-sided Agent2Agent marketplace, shipped.</li>
               <li>What follows are the receipts.</li>
             </ul>
           </div>
           <div class="media duo">
-            <figure><img class="asset" src="../../assets/deploy-log-1-cadence.png" alt="Week-by-week production deploy cadence, 143 deploys over 12 weeks peaking at 23 in mid-May."><figcaption class="asset-caption">SHIPPING CADENCE (W16–W28)</figcaption></figure>
-            <figure><img class="asset" src="../../assets/deploy-log-2-breakdown.png" alt="Named landings by market side: demand 14, supply 10, transaction spine 17, substrate 12, plus 89 iterations."><figcaption class="asset-caption">NAMED LANDINGS BY MARKET SIDE</figcaption></figure>
+            <figure><img class="asset" src="../../assets/deploy-log-1-cadence.png" alt="Week-by-week production deploy cadence, 141 deploys over 10 weeks peaking at 23 in mid-May."><figcaption class="asset-caption">SHIPPING CADENCE (W19–W28)</figcaption></figure>
+            <figure><img class="asset" src="../../assets/deploy-log-2-breakdown.png" alt="Named landings by market side: demand 14, supply 10, transaction spine 17, substrate 12, plus 88 iterations."><figcaption class="asset-caption">NAMED LANDINGS BY MARKET SIDE</figcaption></figure>
           </div>
         </div>
       </section>
